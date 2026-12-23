@@ -104,7 +104,7 @@ Project-smart-kitchen-assistant/
 
 | 정밀도 (Precision) | 재현율 (Recall) | mAP@50 | mAP@50–95 |
 |---:|---:|---:|---:|
-| 0.87 | 0.83 | 0.91 | 0.63 |
+| 0.87 | 0.82 | 0.91 | 0.63 |
 
 <img width="2400" height="1200" alt="YOLOv8 연기 감지 모델 평가 그래프" src="https://github.com/user-attachments/assets/4de8d4c6-20ef-4666-bfaf-3a52f4b22929" />
 
